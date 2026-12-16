@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-- 🔭 I’m currently working on research pertaining to perioperative outcomes
-- 🌱 I’m currently learning how to use github and code
+- 🔭 I’m currently working on research pertaining to behavioral health and perioperative outcomes
 - 👯 I’m looking to collaborate on database projects
-- 🤔 I’m looking for help with coding
 - 📫 How to reach me: meganrolfzen@gmail.com
 
-Update Nov 3, 2025
+Update Dec 16, 2026
 Career Path:
 - Biology undergrad: basic science (platelet and ovarian cancer cell interactions)
 - Medical school and anesthesiology residency/cardiac anesthesia fellowship: clinical outcomes/health services research related to substance use
-- Assistant Professor/T90 Research Fellow: TBD
+- Assistant Professor/T90 Research Fellow: Perioperative pain phenotyping
+- Assistant Professor in Depts of Anesthesiology and Psychiatry: Perioperative depression, multimodal data streams, wearable-derived markers
 
 Research Focus Interest:
 - Mental illness/substance use and preoperative outcomes
